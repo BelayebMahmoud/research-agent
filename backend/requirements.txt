@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+langgraph
+langchain
+langchain-google-genai
+langchain-groq
+langchain-community
+tavily-python
+resend
+python-dotenv
+sse-starlette
+pydantic
